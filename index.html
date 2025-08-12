@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Data Analysis</title>
+  <link rel="icon" href="📊">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📊 Product Data Analysis</h1>
+  </header>
+
+  <main>
+    <section class="stats">
+      <h2>📈 Basic Statistics</h2>
+      <div class="stat-grid">
+        <div><strong>Average Price:</strong> $<span id="avg-price">--</span></div>
+        <div><strong>Highest Price:</strong> $<span id="high-price">--</span></div>
+        <div><strong>Lowest Price:</strong> $<span id="low-price">--</span></div>
+      </div>
+    </section>
+
+    <section class="chart-section">
+      <h2>📋 Products by Category</h2>
+      <canvas id="categoryChart"></canvas>
+    </section>
+
+    <section class="table-section">
+      <h2>🛍️ Product List</h2>
+      <div class="table-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Category</th>
+              <th>Price ($)</th>
+              <th>Rating</th>
+            </tr>
+          </thead>
+          <tbody id="product-table-body">
+            <!-- JS will insert rows here -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
